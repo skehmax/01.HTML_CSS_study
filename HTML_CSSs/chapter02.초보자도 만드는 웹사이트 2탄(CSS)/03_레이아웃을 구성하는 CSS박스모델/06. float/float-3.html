@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>Float Style Property</title>
+    <style>
+        .box {
+            width: 100px; 
+            height: 100px;
+            background-color: red;
+            margin: 10px; 
+            padding: 10px;
+            /* 태그를 오른쪽으로 붙입니다. */
+            float: right;
+        }
+
+        #box1{
+            background-color: #ffd8ff;
+            float: left;
+        }
+        #box2{
+            background-color: #0094ff;
+            float: left;
+        }
+        #box3{
+            background-color: #00ff21;
+            /* float의 영향을 안 받도록 한다 */
+            /* left: float left의 영향을 안받도록 */
+            /* right: float right의 영향을 안받도록 */
+            /* both: float left, right 둘 다의 영향을 안 받도록 */
+            clear: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">1</div>
+    <div class="box">2</div>
+</body>
+</html>

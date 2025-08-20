@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>네이버 고정형 레이아웃 만들기</title>
+      <link rel="stylesheet" href="./fixed layout(네이버)/step1/style.css" />
+      <style>
+         p{
+            font-size: 50px;
+         }
+
+         main{
+            width: 1200px;
+         }
+
+         .aside{
+            width: 300px;
+            height: 2600px;
+
+         }
+
+         footer{
+            height: 500px;
+            overflow: hidden;
+            /* overflow하면 좋은 이유. float를 적용했기 때문에 둥둥 떠있고 얘들이 영향을 받는데, 해결 방법:1. overflow:hidden 2. clear를 하면 된다. */
+         }
+
+         header{
+            height: 280px;
+            background: aqua;
+            position: relative;
+         }
+
+         .header_search{
+            height: 200px;
+         }
+      </style>
+   </head>
+   <body>
+      <div class="wrap">
+         <header class="header"><p>header</p></header>
+         <main>
+            <div class="left">
+               <!-- 광고배너 -->
+               <section><p>광고배너</p></section>
+
+               <!-- 뉴스스탠드 -->
+               <section>뉴스스탠드</section>
+
+               <!-- 오늘 읽을만한 글(리빙 탭 기준) -->
+               <section>오늘 읽을만한 글(리빙 탭 기준)</section>
+            </div>
+            <aside class="aside">
+               <!-- 로그인  -->
+               <section><p>로그인</p></section>
+
+               <!-- 미니뉴스 -->
+               <section></section>
+
+               <!-- 사이드 광고배너 -->
+               <section></section>
+
+               <!-- 쇼핑광고 -->
+               <section></section>
+            </aside>
+         </main>
+         <footer class="footer"><p>footer</p></footer>
+      </div>
+   </body>
+</html>

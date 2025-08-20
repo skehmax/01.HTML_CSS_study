@@ -1,0 +1,259 @@
+@charset "uft-8";
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Gothic+Coding&display=swap');
+
+/* common.css => 모든 html 페이지에 공통으로 적용되는 css */
+/* reset.css 삽입 */
+@import url('./reset.css');
+
+/* 공통 버튼 디자인 */
+.button--shape-red {
+   background-color: #e91b1b;
+   border: none;
+   color: white;
+   padding: 12px;
+   text-align: center;
+   text-decoration: none;
+   display: inline-block;
+   margin: 4px 2px;
+   cursor: pointer;
+}
+
+.button--shape-beige {
+   background-color: transparent;
+   border: 1px solid rgb(122, 122, 98);
+   color: white;
+   padding: 9px;
+   text-align: center;
+   text-decoration: none;
+   display: inline-block;
+   margin: 4px 2px;
+   cursor: pointer;
+}
+
+.button--shape-white {
+   background-color: #ffffff;
+   border: none;
+   color: black;
+   padding: 5px;
+   text-align: center;
+   text-decoration: none;
+   display: inline-block;
+   margin: 4px 2px;
+   cursor: pointer;
+}
+
+.font--gothic {
+   font-family: 'Nanum Gothic Coding', monospace, sans-serif;
+}
+
+.font--jua {
+   font-family: 'Jua', sans-serif;
+}
+
+/* 헤더 */
+nav{
+   position: fixed;
+   top: 0;
+   left: 0;
+   background-color: white;
+   z-index: 1000;
+   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+   width: 100%;
+}
+
+.nav-container {
+   height: 100px;
+   background: gray;
+   /* width: 100%; 블록태그 이므로 생략가능 */
+   max-width: 1200px; /* 최대 사이즈: 1200px 보다 커지지 X */
+   margin: 0 auto;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 0 20px;
+}
+
+.logo {
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
+}
+.logo img {
+   width: 60px;
+}
+
+#toggle-menu {
+   display: none;
+}
+
+.menu-toggle-label {
+   display: flex;
+   flex-direction: column;
+   cursor: pointer;
+   z-index: 1001;
+}
+
+.menu-toggle-label span {
+   height: 3px;
+   width: 25px;
+   background: #000;
+   margin: 4px 0;
+}
+
+.menu {
+   display: flex;
+   /* 메뉴가 다시 보임 */
+   flex-direction: column;
+   list-style: none;
+   background-color: #fff;
+   width: 100%;
+   position: absolute;
+   top: 100%;
+   left: 0;
+   border-top: 1px solid #ccc;
+   z-index: 1000;
+}
+
+#toggle-menu:checked + .menu-toggle-label + .menu {
+   display: flex;
+}
+
+.menu > li {
+   border-top: 1px solid #eee;
+   position: relative;
+   font-size: 1.3rem;
+}
+
+.menu li{
+   border: none;
+}
+
+.menu > li{
+   /* 하위 메뉴가 기준점을 잡게하기 위해 */
+   position: relative;
+}
+
+.submenu {
+   position: absolute;
+   top: 53px;
+   left: 0;
+   background-color: #f9f9f9;
+   position: static;
+   
+   list-style: none;
+}
+
+/* 푸터 */
+.footer {
+   height: 350px;
+   background: #2b0200;
+   color: rgb(236, 229, 203);
+}
+
+.footer__level1 {
+   display: none;
+}
+
+.footer__level1 > ul.sitemap {
+   display: flex;
+   justify-content: space-between;
+   /* width: 100%; */
+   max-width: 1140px;
+   margin: 0 auto;
+   padding: 35px 30px;
+   border-bottom: 1px solid;
+}
+
+.footer__level1 ul.sitemap__list > li {
+   padding: 8px 0;
+   font-size: 0.9rem;
+}
+
+.footer__level1 ul.sitemap__list > li > a {
+   color: rgb(197, 190, 179);
+   font-weight: bold;
+   font-family: 'Nanum Gothic Coding', monospace, sans-serif;
+}
+
+.footer__level1 > ul.sitemap a.top {
+   font-size: 1.5rem;
+   display: inline-block;
+   margin-bottom: 15px;
+   color: white;
+}
+
+.footer__level2 > div {
+   /* width: 100%; */
+   max-width: 1140px;
+   display: flex;
+   flex-direction: column;
+}
+
+.footer__level2 ul {
+   display: flex;
+   padding: 30px 20px;
+   justify-content: space-between;
+}
+
+.footer__level2 .button-line {
+   text-align: right;
+   padding-right: 20px;
+}
+
+.footer__level2 .button-line > button {
+   border-radius: 35px;
+   margin-top: 15px;
+   font-size: 0.8em;
+}
+
+.footer__level2 .address-line {
+   padding: 50px 10px 0;
+}
+
+.footer__level2 .address-line > * {
+   text-align: left;
+   font-size: 0.8rem;
+}
+
+.footer__level2 .address-line > h2 {
+   padding-bottom: 20px;
+}
+
+.footer__level2 .address-line > div {
+   padding-top: 20px;
+}
+
+.footer__level2 .private-line li {
+   font-size: 0.9rem;
+}
+
+/* 767px 이상 */
+@media all and (min-width: 767px) {
+   .footer {
+      height: 680px;
+   }
+
+   .footer__level1 {
+      display: block;
+   }
+
+   .footer__level2 > div {
+      /* width: 100%; */
+      max-width: 1140px;
+      margin: 60px auto 0;
+      display: flex;
+      flex-direction: row-reverse;
+      padding: 0 30px;
+   }
+
+   .footer__level2 > div > .private-line {
+      /* 가변그리드 계산 X */
+      width: 30%;
+   }
+
+   .footer__level2 > div > .address-line {
+      /* 가변그리드 계산 X */
+      width: 70%;
+      padding: 0;
+   }
+}

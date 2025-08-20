@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <style>
+         /* height를 %(비율)로 주는 방법 */
+         /* html, body는 기본적으로 height를 가지고 있지 않으므로 아래와 같이 height를 지정해줘야 한다. -> body 안에 오는 박스의 height를 비율로 주고 싶을 경우*/
+         html,
+         body {
+             /* margin: 0; */
+             /* body의 기본 margin을 없애준다 */
+             height: 100%;
+         }
+
+         .box1 {
+             border: 1px solid black;
+             height: 70%; 
+             /* 브라우저의 높이에 따라서 height 70%를 지정 */
+             /* height: 600px; */
+         }
+      </style>
+   </head>
+   <body>
+      <div class="box1">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse sequi veniam dolorum architecto? Nostrum aliquam velit mollitia consequatur neque non, voluptatibus, sapiente reiciendis tempora sequi repudiandae harum quae ex optio.</div>
+   </body>
+</html>

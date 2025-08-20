@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="utf-8" />
+      <title>가상 요소</title>
+      <style>
+         input :enabled{
+            background-color: #eaffea;
+         }
+
+         input :disabled{
+            background-color: red;
+         }
+
+         button :disabled{
+            background-color: blue;
+            color: #fff;
+         }
+      </style>
+   </head>
+   <body>
+      <h3>회원가입</h3>
+
+      <form>
+         <label> 이름: <input type="text" name="name" /> </label>
+         <br />
+
+         <label> 이메일: <input type="email" name="email" disabled /> </label>
+         <br />
+
+         <button type="submit">제출</button>
+         <button type="button" disabled>비활성 버튼</button>
+      </form>
+   </body>
+</html>

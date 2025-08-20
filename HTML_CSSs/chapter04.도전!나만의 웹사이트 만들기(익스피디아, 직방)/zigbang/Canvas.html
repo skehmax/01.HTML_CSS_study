@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagram Analysis Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    .section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .section h2 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    th, td {
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+
+    th {
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Diagram Analysis Dashboard</h1>
+  </header>
+
+  <div class="container">
+    <!-- Block Diagram Section -->
+    <div class="section">
+      <h2>Block Diagram</h2>
+      <img src="/mnt/data/55490904-964a-4efc-8ebe-048d85b54be4.png" alt="Block Diagram" />
+      <p>This diagram shows the flow of control or data between logic blocks. Analyze signal flow, input/output, and processing logic.</p>
+    </div>
+
+    <!-- Timing Diagram Section -->
+    <div class="section">
+      <h2>Timing Diagram</h2>
+      <img src="/mnt/data/f895bf56-dd33-4f6e-9029-eb1c6ea89a9c.png" alt="Timing Diagram" />
+      <p>Observe signal transitions over time, detect edges (rising/falling), and correlate signal behavior with clock cycles.</p>
+    </div>
+
+    <!-- Logic Table Section -->
+    <div class="section">
+      <h2>Logic Table</h2>
+      <img src="/mnt/data/f7201ae4-aa43-49c9-98fd-18cbb846db80.png" alt="Logic Table" />
+      <table>
+        <thead>
+          <tr>
+            <th>Current State</th>
+            <th>Input</th>
+            <th>Next State</th>
+            <th>Output</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Q0</td>
+            <td>0</td>
+            <td>Q1</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>Q0</td>
+            <td>1</td>
+            <td>Q2</td>
+            <td>1</td>
+          </tr>
+          <!-- Add more rows as needed -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Explanation Section -->
+    <div class="section">
+      <h2>Explanation</h2>
+      <p>This dashboard summarizes and visualizes the analyzed diagrams, enabling a clearer understanding of system behavior. Review each section to interpret logic flow, timing accuracy, and system state transitions.</p>
+    </div>
+  </div>
+</body>
+</html>

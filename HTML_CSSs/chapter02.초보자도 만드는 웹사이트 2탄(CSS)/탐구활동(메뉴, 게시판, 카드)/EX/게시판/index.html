@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>게시판 메인</title>
+      <link rel="stylesheet" href="./style.css" />
+   </head>
+   <body>
+      <header>
+         <h1>게시판</h1>
+      </header>
+      <main>
+         <div class="search-area">
+            <!-- 검색 영역 -->
+            <select>
+               <option value="title">제목</option>
+               <option value="writer">작성자</option>
+            </select>
+            <input type="text" placeholder="검색어를 입력하세요" />
+            <button type="button">검색</button>
+         </div>
+         <table>
+            <thead>
+               <tr>
+                  <th>번호</th>
+                  <th>제목</th>
+                  <th>작성자</th>
+                  <th>작성일</th>
+                  <th>조회수</th>
+               </tr>
+            </thead>
+            <tbody>
+               <tr>
+                  <td>1</td>
+                  <td><a href="./view.html"> 제목1 </a></td>
+                  <td>작성자1</td>
+                  <td>2025.04.28</td>
+                  <td>8</td>
+               </tr>
+               <tr>
+                  <td>2</td>
+                  <td><a href="./view.html"> 제목1 </a></td>
+                  <td>작성자1</td>
+                  <td>2025.04.28</td>
+                  <td>8</td>
+               </tr>
+               <tr>
+                  <td>3</td>
+                  <td><a href="./view.html"> 제목1 </a></td>
+                  <td>작성자1</td>
+                  <td>2025.04.28</td>
+                  <td>8</td>
+               </tr>
+               <tr>
+                  <td>4</td>
+                  <td><a href="./view.html"> 제목1 </a></td>
+                  <td>작성자1</td>
+                  <td>2025.04.28</td>
+                  <td>8</td>
+               </tr>
+               <tr>
+                  <td>5</td>
+                  <td><a href="./view.html"> 제목1 </a></td>
+                  <td>작성자1</td>
+                  <td>2025.04.28</td>
+                  <td>8</td>
+               </tr>
+               <tr>
+                  <td>6</td>
+                  <td><a href="./view.html"> 제목1 </a></td>
+                  <td>작성자1</td>
+                  <td>2025.04.28</td>
+                  <td>8</td>
+               </tr>
+            </tbody>
+         </table>
+         <div class="pagination">
+            <!-- 페이지 추가 -->
+            <a href="#">&lt;&lt;</a>
+            <a href="#">&lt;</a>
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#">&gt;</a>
+            <a href="#">&gt;&gt;</a>
+         </div>
+         <div class="button-area">
+            <!-- 글쓰기 버튼 -->
+            <a href="./write.html" class="btn">새글</a>
+         </div>
+      </main>
+   </body>
+</html>

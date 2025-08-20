@@ -1,0 +1,67 @@
+* {
+   margin: 0;
+   padding: 0;
+}
+
+body {
+   background: #ccc;
+   padding: 20px;
+}
+/* 아이디 선택자 -> 사인업 */
+#signup {
+   background: #fff;
+   border: 1px solid #222;
+   border-radius: 5px;
+   padding: 20px;
+   width: 400px;
+   margin: 30px auto;
+}
+
+#signup > fieldset {
+   border: 1px solid #ccc;
+   margin-bottom: 30px;
+}
+
+/* #signup > fieldset > legend{} */
+/* 위에 걸로 하셔도 되고 밑에걸로 하셔도 되요 */
+#signup legend {
+   font-size: 16px;
+   font-weight: bold;
+   padding-left: 5px;
+   padding-bottom: 10px;
+}
+
+/* #signup > fieldset > ul> li{} */
+/* 위에 걸로 할 수도 있고 밑에 걸로 할 수도 있어요. */
+#signup ul li {
+   line-height: 30px;
+   list-style: none;
+   padding: 5px 10px;
+   margin-bottom: 2px;
+}
+
+/* #signup > fieldset > button{} */
+#signup button {
+   border: 1px solid #222;
+   border-radius: 20px;
+   font-size: 16px;
+   letter-spacing: 1px;
+   display: block;
+   margin: 0 auto;
+   padding: 7px 25px;
+   /* 만약 패딩이 안되실때는 디스플레이 속성을 바꿔보세요 */
+   /* 패딩이 CBC(Case by case)에요. 인라인에 적용 될 때도 있고 안될 때도 있어요 */
+   /* 인라인태그에서 마진은 확실히 안 먹혀요 */
+}
+
+#signup > fieldset > ul > li > label
+
+#signup ul > li > label
+/* signup에서 모든 ul 태그를 불러온 후 li를 찾는다. */
+/* 방법은 되게 다양하게 선택자로 쓰실 수 있어요 */
+
+#signup label {
+   float: left;
+   font-size: 13px;
+   width: 110px;
+}

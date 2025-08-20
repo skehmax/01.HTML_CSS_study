@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>반응형 네비게이션 바</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: sans-serif;
+        height: 2000px;
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: #333;
+        z-index: 999;
+      }
+
+      .nav-container {
+        max-width: 1024px;
+        margin: 0 auto;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo img {
+        width: 50px;
+        height: auto;
+      }
+
+      .nav-menu {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .nav-menu li a {
+        display: block;
+        padding: 14px 16px;
+        color: white;
+        text-decoration: none;
+        transition: background 0.3s;
+      }
+
+      .nav-menu li a:hover {
+        background-color: #4d4c4c;
+      }
+
+      .nav-menu .active {
+        background-color: #448ada;
+      }
+
+      /* 반응형: 768px 이하에서는 세로 메뉴 */
+      @media (max-width: 768px) {
+        .nav-container {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .nav-menu {
+          flex-direction: column;
+          width: 100%;
+        }
+
+        .nav-menu li a {
+          width: 100%;
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <a href="#" class="logo">
+          <img src="./images/photo.jpg" alt="logo" />
+        </a>
+        <ul class="nav-menu">
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Get Involved</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Login</a></li>
+          <li><a href="#" class="active">Donate Now</a></li>
+        </ul>
+      </nav>
+    </header>
+  </body>
+</html>

@@ -1,0 +1,350 @@
+@charset "utf-8";
+/* index.html */
+
+.wrap {
+   background: wheat;
+   padding-top: 100px;
+   max-width: 1440px;
+   margin: 0 auto;
+}
+
+section .con {
+   height: 100%;
+}
+
+.carousel {
+   height: 480px;
+}
+
+.slider__content {
+   background: thistle;
+}
+
+.slider__content .carousel-item.slide1 {
+   background: url(../images/slide1_S.png);
+   background-size: cover;
+   background-position: center;
+   height: 480px;
+}
+.slider__content .carousel-item.slide2 {
+   background: url(../images/slide2_S.png);
+   background-size: cover;
+   background-position: center;
+   height: 480px;
+}
+.slider__content .carousel-item.slide3 {
+   background: url(../images/slide3_S.png);
+   background-size: cover;
+   background-position: center;
+   height: 480px;
+}
+
+.youtube {
+   height: 605px;
+}
+
+.youtube__content {
+   background: tomato;
+}
+
+.sns {
+   height: 160px;
+}
+
+.sns__content {
+   background: #683a2f;
+}
+
+.content__list {
+   display: flex;
+   flex-direction: row;
+   height: 100%;
+}
+
+.content__list > li > a > .icon {
+   padding-right: 0px;
+   font-size: 3rem;
+}
+
+.content__list > li > a > .sns-txt {
+   text-align: center;
+}
+
+.content__list > li > a > .sns-txt > span:nth-of-type(2) {
+   border-radius: 5px;
+   margin-top: 10px;
+   font-size: 0.8em;
+   font-weight: bold;
+   display: inline-block;
+}
+
+.content__list > li {
+   flex: 1;
+   text-align: center;
+}
+
+.content__list > li > a {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   height: 100%;
+   width: 100%;
+   color: white;
+}
+
+.content__list > li > a > div > span {
+   display: block;
+}
+
+.content__list > li > a > .fab {
+   font-size: 3rem;
+   color: white;
+}
+
+.guide {
+   /* height: 480px; */
+   height: 800px;
+}
+
+.guide__content {
+   display: flex;
+   flex-direction: column;
+}
+
+.guide__content > div {
+   flex: 1;
+   text-align: center;
+}
+
+.guide__content > .content__app {
+   background-color: #c7a086;
+   background-image: url(../images/app.png);
+   background-size: cover;
+   background-position: center;
+}
+
+.guide__content > .content__delivery {
+   background-color: #b38567;
+   background-image: url(../images/delivery.png);
+   background-size: cover;
+   background-position: center;
+}
+
+.store {
+   height: 370px;
+}
+
+.store__content {
+   background: white;
+}
+
+.store__content > .search {
+   padding: 50px 5px;
+}
+
+.store__content > .search .button {
+   border-radius: 30px;
+   margin-top: 15px;
+   font-size: 1em;
+}
+
+.store__content > .search > h2,
+.store__content > .search > p {
+   text-align: center;
+}
+
+.store__content > .search > h2 {
+   font-size: 2rem;
+}
+
+.store__content > .search > p:nth-of-type(1) {
+   font-size: 1.5rem;
+}
+
+.store__content > .search > p:nth-of-type(2) {
+   margin-bottom: 30px;
+}
+
+.store__content > .search > ul {
+   overflow: hidden;
+   /* 1144 ÷ 1440 */
+   /* width: 79.44%; */
+   margin: 0 auto;
+}
+
+.store__content > .search > ul li {
+   float: left;
+   width: 33.33%;
+   text-align: center;
+}
+
+.store__content > .search > ul li > img {
+   display: block;
+   width: 60px;
+   margin: 0 auto;
+}
+
+.store__content > .search > ul li > .search-txt {
+   display: none;
+}
+
+.store__content > .search > ul li > em {
+   color: red;
+}
+
+.banner {
+   height: 200px;
+}
+
+.banner__content {
+   background-image: url(../images/bg_home_cs.png);
+   background-size: cover;
+   background-position: center;
+   color: white;
+   display: flex;
+   flex-direction: column;
+}
+
+.banner__content > .order-text {
+   padding: 40px 30px 10px;
+}
+
+.banner__content > .phone {
+   font-size: 2.5rem;
+   padding-left: 30px;
+}
+
+/* 테블릿: 767px 이상*/
+@media all and (min-width: 767px) {
+   .guide {
+      height: 380px;
+   }
+
+   .guide__content {
+      flex-direction: row;
+   }
+
+   .guide__content > .content__delivery {
+      background-size: 120% 100%;
+   }
+
+   .store {
+      height: 597px;
+   }
+
+   .store__content > .search {
+      padding: 140px 5px;
+   }
+
+   .store__content > .search > h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+   }
+
+   .store__content > .search > ul li {
+      width: 16.45%;
+      border-right: 1px solid rgb(209, 209, 209);
+   }
+
+   .store__content > .search > ul li:last-child {
+      border-right: none;
+   }
+
+   .store__content > .search > ul {
+      width: 79.44%;
+      margin: 0 auto;
+   }
+
+   .store__content > .search > ul li > img {
+      width: 90px;
+   }
+
+   .store__content > .search > ul li > .search-txt {
+      display: block;
+      margin: 15px 0;
+   }
+
+   .store__content > .search > ul li > em {
+      font-size: 1.4rem;
+   }
+
+   .banner__content {
+      flex-direction: row;
+   }
+
+   .banner__content > .order-text {
+      /* 630px ÷ 1140px */
+      width: 55.26%;
+      /* 50px ÷ 1140px */
+      /* padding-left: 4.38%; */
+      padding: 0 0 0 4.38%;
+   }
+
+   .banner__content > .order-text > h1 {
+      font-size: 2.3rem;
+      padding-top: 60px;
+   }
+
+   .banner__content > .order-text > p {
+      font-size: 1.3rem;
+      display: inline;
+   }
+
+   .banner__content > .order-text > p:nth-of-type(2):before {
+      content: '/ ';
+   }
+
+   .banner__content > .phone {
+      /* 410px ÷ 1140px */
+      width: 36.96%;
+      flex-direction: row;
+      /* 50px ÷ 1140px */
+      padding-right: 4.38%;
+      padding-top: 75px;
+      text-align: center;
+   }
+
+   .slider__content .carousel-item.slide1 {
+      background: url(../images/slide1.png);
+      background-size: cover;
+      background-position: center;
+      height: 480px;
+   }
+   .slider__content .carousel-item.slide2 {
+      background: url(../images/slide2.png);
+      background-size: cover;
+      background-position: center;
+      height: 480px;
+   }
+   .slider__content .carousel-item.slide3 {
+      background: url(../images/slide3.png);
+      background-size: cover;
+      background-position: center;
+      height: 480px;
+   }
+
+   .content__list > li > a {
+      flex-direction: row;
+      align-items: center;
+   }
+
+   .content__list > li > a > .icon {
+      font-size: 5rem;
+      padding-right: 10px;
+   }
+
+   .content__list > li > a > .sns-txt {
+      text-align: left;
+   }
+}
+
+/* pc: 1024px 이상 */
+@media all and (min-width: 1024px) {
+   .guide {
+      height: 380px;
+   }
+
+   .guide__content > .content__delivery {
+      background-size: cover;
+   }
+}

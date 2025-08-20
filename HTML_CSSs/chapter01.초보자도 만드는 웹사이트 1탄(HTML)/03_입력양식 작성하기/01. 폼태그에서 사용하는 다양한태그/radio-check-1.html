@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=, initial-scale=1.0" />
+      <title>Document</title>
+   </head>
+   <body>
+      <form action="">
+         <!-- <fleldset> : form 태그 안에서 영역을 지정 -->
+         <!-- <fleldset>태그 필수 요소 X -->
+         <!-- <legend>태그 필수 요소 X -->
+         <fieldset>
+            <legend>상품 선택</legend>
+            <p><b>주문할 상품을 선택해 주세요</b></p>
+            <!-- 그룹핑은 name으로 한다 -->
+            <!-- checkbox: 그룹핑은 요소 중에서 중복선택 가능 -->
+            <!-- radio: 그룹핑된 요소 중에서 하나만 선택 가능 -->
+            <!-- value 속성의 속성값이 실제 서버로 전송되는 데이터 -->
+            <!-- value의 속성값은 임의로 의미가 있는 단어 지정, 한글 X, 영문자 숫자 등 가능 -->
+
+            <label for="box_s_3"><input type="checkbox" id="box_s_3" name="box" value="s_3" />선물용 3kg</label>
+            <label for="box_s_5"><input type="checkbox" id="box_s_5" name="box" value="s_5" />선물용 5kg</label>
+
+            <input type="checkbox" id="box_f_3" name="box" value="f_3" checked /><label for="box_f_3">가정용 3kg</label>
+            <!-- checked 속성이 있는 것은 웹사이트 들어갔을 때 체크된 상태로 보인다. -->
+            <input type="checkbox" id="box_f_5" name="box" value="s_5" /><label for="box_f_5">가정용 5kg</label>
+
+            <p><b>포장 선택</b></p>
+            <label for="gift_yes"> <input type="radio" name="gift" id="gift_yes" value="yes" checked />namedefine</label>
+            <label for="gift_no"> <input type="radio" name="gift" id="gift_no" value="no" />What'smeannickname</label>
+
+            <!-- 위는 오류가 난 코드//아래가 예제 원본 코드 -->
+
+            <!-- <p><b>포장 선택</b></p>
+            <label for="gift_yes"><input type="radio" name="gift" id="gift_yes" value="yes" checked />선물 포장</label>
+            <label for="gift_no"> <input type="radio" value="no" name="gift" id="gift_no" /> 선물 포장 안함</label> -->
+
+         </fieldset>
+         <fieldset>
+            <legend>배송 정보</legend>
+            <ul>
+               <li>
+                  <label for="">이름</label>
+                  <input type="text" name="user-name" id="user-name" />
+               </li>
+               <li>
+                  <label for="addr">배송주소</label>
+                  <input type="text" name="addr" id="addr" />
+               </li>
+               <li>
+                  <label for="email">이메일</label>
+                  <input type="email" name="email" id="email" />
+               </li>
+               <li>
+                  <label for="phone">연락처</label>
+                  <input type="tel" name="phone" id="phone" />
+               </li>
+               <li>
+                  <!-- <input type="submit" value="주문" />
+                  <input type="reset" value="취소" /> -->
+                  <button type="submit">주문</button>
+                  <button type="reset">취소</button>
+               </li>
+            </ul>
+         </fieldset>
+      </form>
+   </body>
+</html>

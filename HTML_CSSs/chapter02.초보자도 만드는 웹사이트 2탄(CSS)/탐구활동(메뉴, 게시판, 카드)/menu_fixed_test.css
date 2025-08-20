@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* 전체 nav 영역 고정 */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #333;
+  z-index: 1000;
+}
+
+/* 내부 컨테이너: 로고 + 메뉴 정렬 */
+.nav-inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap; /* 줄바꿈 방지 */
+}
+
+/* 로고 이미지 */
+.logo img {
+  height: 60px; /* 고정 높이로 줄이기 */
+  width: auto; /* 비율 유지 */
+  object-fit: contain;
+}
+
+/* 메뉴 기본 */
+.nav-menu, .nav-right {
+  list-style: none;
+  display: flex;
+    flex-wrap: nowrap; /* 줄바꿈 방지 */
+  gap: 10px; /* 간격 최소화 */
+}
+
+.nav-right{
+    align-items: flex-end;
+  }
+
+/* 각 메뉴 항목 */
+.nav-menu li a, .nav-right li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 12px; /* padding 줄여서 공간 절약 */
+  font-size: 18px; /* 글자 크기 조절 */
+  /* text-align: center; */
+}
+
+.nav-menu a:hover {
+  background-color: #4d4c4c;
+}
+
+.active {
+  background-color: #448ada;
+}
+
+/* 반응형 (768px 이하에서 메뉴 세로 배치) */
+@media (max-width: 768px) {
+  .nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-menu, .nav-right {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-right{
+    align-items: flex-end;
+  }
+
+  .nav-menu li, .nav-right li {
+    width: 100%;
+  }
+
+  .nav-menu a , .nav-right a{
+    text-align: left;
+    width: 100%;
+  }
+}

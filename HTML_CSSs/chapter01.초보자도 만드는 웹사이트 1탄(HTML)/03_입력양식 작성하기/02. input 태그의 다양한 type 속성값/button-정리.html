@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+   </head>
+   <body>
+      <form action="">
+         <label for="user_id">아이디</label>
+         <input type="text" id="user_id" name="user_id" />
+
+         <label for="user_pw">패스워드</label>
+         <input type="password" id="user_pw" name="user_pw" />
+
+         <!-- submit 버튼과 같은 기능(입력한 내용을 버튼 클릭시 서버에 전송) -->
+         <input type="image" src="./images/login.png" alt="로그인" />
+         <input type="submit" value="로그인" />
+         <button type="submit">로그인</button>
+
+         <hr />
+
+         <!-- 일반 버튼 -->
+         <input type="button" value="새창열기" onclick="window.open('datetime.html')" />
+         <button onclick="window.open('datetime.html')">새창열기</button>
+
+         <!-- a태그를 사용한 버튼 -->
+         <a href="http://www.naver.com">
+            <img src="./images/login.png" alt="" />
+         </a>
+
+         <!-- 사용 X 문법에러(물론 실행은 되는데 문법적으로 잘못 된 것) -->
+         <a href="http://www.naver.com">
+            <input type="button" value="네이버" />
+         </a>
+
+         <a href="http://www.naver.com">
+            <button>네이버</button>
+         </a>
+      </form>
+   </body>
+</html>

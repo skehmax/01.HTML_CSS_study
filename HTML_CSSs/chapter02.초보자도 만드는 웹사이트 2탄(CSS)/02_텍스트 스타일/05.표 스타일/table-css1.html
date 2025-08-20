@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 테이블에 테두리를 주기 위해선 table, td, th 전부 border를 적용해야 한다. */
+        table {
+            border: 1px solid black; 
+            /* 테이블 border 만들기*/
+            width: 600px; 
+            /* 테이블 너비 지정*/
+            /* width는 선택사항, border collpase는 법칙, 필수사항 */
+            caption-side: bottom; 
+            /* 캡션의 위치 변경*/
+            border-collapse: collapse;
+            /* collapse 선을 합쳐주는 것, separate 선이 분리되는 것 */
+            /* 기본 값은 separate이다 */
+            /* border-collpase는 td,th 나 body에 들어가면 안된다. 무조건 table에 넣어야 한다. */
+        }
+
+        td, th {
+            border: 1px dotted black; 
+            /* border: 1px solid black; solid는 직선, 닷은 점선*/
+            /* 테이블 border 만들기*/
+            padding: 10px; 
+            /* 셀 내부여백 */
+            text-align: center; 
+            /* 셀 텍스트 정렬*/
+        }
+    </style>
+</head>
+<body>
+    <h2>상품 구성</h2>
+    <table>
+        <caption>선물용과 가정용 상품 구성</caption>
+        <thead>
+            <tr>
+                <th>용도</th>
+                <th>중량</th>
+                <th>개수</th>
+                <th>가격</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">선물용</td>
+                <td>3kg</td>
+                <td>11~16과</td>
+                <td>35,000원</td>
+            </tr>
+            <tr>
+                <td>5kg</td>
+                <td>18~26과</td>
+                <td>52,000원</td>
+            </tr>
+            <tr>
+                <td rowspan="2">가정용</td>
+                <td>3kg</td>
+                <td>11~16과</td>
+                <td>30,000원</td>
+            </tr>
+            <tr>
+                <td>5kg</td>
+                <td>18~26과</td>
+                <td>47,000원</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

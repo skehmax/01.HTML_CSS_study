@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <style>
+         * {
+            margin: 0;
+            padding: 0;
+         }
+
+         #wrap {
+            width: 960px;
+            height: 500px;
+            background: skyblue;
+            margin: 0 auto;
+         }
+
+         #wrap div {
+            width: 300px;
+            height: 100%;
+            background: salmon;
+         }
+
+         /* 해상도 0 ~ 959px */
+         @media all and (max-width: 959px) {
+            #wrap {
+               width: 100%;
+            }
+
+            #wrap div {
+               /* 가변그리드 공식 */
+               /* 300px ÷ 960px X 100 = 31.25 */
+               width: 31.25%;
+            }
+         }
+      </style>
+   </head>
+   <body>
+      <div id="wrap">
+         <div></div>
+      </div>
+   </body>
+</html>

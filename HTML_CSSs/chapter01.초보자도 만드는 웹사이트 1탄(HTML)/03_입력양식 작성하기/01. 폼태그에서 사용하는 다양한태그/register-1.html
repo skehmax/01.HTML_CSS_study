@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+   </head>
+   <body>
+      <h1>회원 가입을 환영합니다</h1>
+
+      <form action="register-1">
+         <fieldset>
+            <legend>회원가입을 환영합니다</legend>
+            <p><b>사용자 정보</b></p>
+
+            <ul>
+               <li>
+                  <label for="id_typing">아이디</label>
+                  <input type="text" id="id_typing" name="user_id" size="20" />
+               </li>
+               <li>
+                  <label for="email_typing">이메일</label>
+                  <input type="email" id="email_typing" name="user_email" size="20" />
+               </li>
+               <li>
+                  <label for="pass_typing">비밀번호</label>
+                  <input type="password" id="pass_typing" name="user_pass" size="20" />
+               </li>
+               <li>
+                  <label for="pass_chk">비밀번호 확인</label>
+                  <input type="password" id="pass_chk" name="user_passchk" size="20" />
+               </li>
+               <li>
+                  <label for="sel1">가입 경로</label>
+                  <select name="where" id="sel1">
+                     <option value="opt1">블로그</option>
+                     <option value="opt2">검색</option>
+                     <option value="opt3" selected>SNS</option>
+                     <option value="opt4">기타</option>
+                  </select>
+               </li>
+               <li>
+                  <label for="sticky">메모</label>
+                  <textarea name="sticky" id="sticky" cols="40" rows="4"></textarea>
+               </li>
+            </ul>
+         </fieldset>
+         <fieldset>
+            <legend>이벤트와 새로운 소식</legend>
+
+            <input type="radio" name="mailing" id="mailing" value="yes" checked />
+            <label for="yes">메일 수신</label>
+            <input type="radio" name="nomail" id="nomail" value="no" />
+            <label for="nomail">메일 수신 안함</label>
+         </fieldset>
+         
+         <div id="button">
+            <input type="submit" value="가입하기" />
+            <input type="reset" value="취소" />
+         </div>
+      </form>
+   </body>
+</html>

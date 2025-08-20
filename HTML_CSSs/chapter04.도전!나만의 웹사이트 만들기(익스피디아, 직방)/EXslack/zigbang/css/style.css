@@ -1,0 +1,122 @@
+@charset "utf-8";
+
+/* 초기화 CSS */
+
+body {
+   margin: 0;
+   padding: 0;
+   font-size: 0.9em;
+}
+
+ul {
+   list-style: none;
+   margin: 0;
+   padding: 0;
+}
+
+a {
+   color: black;
+   text-decoration: none;
+}
+
+/* 부트스트랩 초기화 CSS 방지 */
+p {
+   margin: 0;
+}
+
+/* 고정형 만들기 */
+
+.wrap {
+   min-width: 1300px;
+   overflow: hidden;
+}
+
+/* 헤더 */
+
+header {
+   position: relative;
+   height: 85px;
+}
+
+nav {
+   background: white;
+   border-bottom: 1px solid rgb(193, 193, 193);
+   display: flex;
+   align-items: center;
+}
+
+/* 상위 메뉴 */
+.nav__menu > li {
+   /* 수평정렬 */
+   display: inline-block;
+   padding: 20px;
+
+   /* 하위 메뉴를 만들기 위해 적용 */
+   position: relative;
+   top: 0;
+}
+
+.w1 {
+   display: block;
+   font-size: 17px;
+   font-weight: bold;
+}
+
+.w2 {
+   display: block;
+   font-size: 13px;
+}
+
+/* 하위 메뉴 */
+.sub-menu {
+   display: none;
+   width: 200px;
+   background: white;
+   border: 1px solid rgb(202, 202, 202);
+
+   /* 하위메뉴의 위치 지정을 위해 absolute적용
+   (상위 relative 포지션을 가지고 있는 li태그를 기준으로 한다) */
+   position: absolute;
+
+   /* 메뉴(header)의 height가 85px 이므로 */
+   top: 85px;
+
+   /* 하위메뉴 안보임 방지 */
+   z-index: 9999;
+}
+
+/* 상위메뉴에 호버시 하위메뉴(.sub-menu)를 보여줌  */
+.nav__menu li:hover .sub-menu {
+   display: block;
+}
+
+.nav__menu li:hover a {
+   /* 상위메뉴 호버시 컬러 */
+   color: orange;
+}
+
+.nav__menu li:hover .sub-menu a {
+   /* 하위메뉴 호버시 컬러  */
+   color: black;
+}
+
+.sub-menu > li {
+   padding: 10px;
+}
+
+/* 로그인 및 회원가입 버튼 */
+
+nav .login {
+   font-size: 11px;
+   background-color: rgb(232, 232, 232);
+   border: 1px solid rgb(202, 202, 202);
+   border-radius: 5px;
+   color: black;
+   width: 125px;
+   height: 30px;
+   margin-right: 20px;
+}
+
+nav .right-menu__btn {
+   width: 113px;
+}

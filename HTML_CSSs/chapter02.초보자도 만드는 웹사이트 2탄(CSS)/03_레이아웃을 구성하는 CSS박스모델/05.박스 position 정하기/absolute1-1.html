@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <style>
+         .parent {
+            position: relative;
+            width: 400px;
+            height: 200px;
+            background: royalblue;
+         }
+         /*  absoulute는 relative를 가진 부모 태그를 기준으로 위치를 잡는다. */
+
+         .child1 {
+            position: absolute;
+            top: 80px;
+            right: 150px;
+            width: 200px;
+            height: 100px;
+            background: salmon;
+         }
+
+         .child2 {
+            position: absolute;
+            top: 80px;
+            right: 100px;
+            width: 200px;
+            height: 100px;
+            background: yellowgreen;
+         }
+         /* div.parent {
+            position: relative;
+            width: 400px;
+            height: 200px;
+            background: royalblue;
+        } 
+
+        div.child1 {
+            position: absolute;
+            top: 80px;
+            right: 150px;
+            width: 200px;
+            height: 100px;
+            background: salmon;
+        }
+
+        div.child2 {
+            position: absolute;
+            top: 80px;
+            right: 100px;
+            width: 200px;
+            height: 100px;
+            background: yellowgreen;
+        } */
+      </style>
+   </head>
+   <body>
+      <div class="parent">
+         <div class="child1">1</div>
+         <div class="child2">2</div>
+      </div>
+   </body>
+</html>

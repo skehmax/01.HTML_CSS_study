@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>직방:ZIGBANG</title>
+
+      <!-- css라이브러리는 내가 작성한 코드 위에 넣기(우선순위) -->
+      <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/css/all.min.css" />
+
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous" />
+
+      <link rel="stylesheet" href="./css/style.css" />
+
+      <!-- HEAD 내부에 JS 수정 추가 -->
+      <script>
+         document.addEventListener('DOMContentLoaded', function () {
+            const tabs = document.querySelectorAll('.tab')
+            const searchInput = document.querySelector('#gsearch')
+            const mainColumns = document.querySelectorAll('.main-column') // 이건 유지
+
+            // 탭 클릭 시, 탭 순서에 따라 활성화되는 main-column도 index로 조작
+
+            const placeholders = {
+               아파트: '원하시는 아파트 단지명, 지역명을 입력하세요',
+               '빌라, 투룸+': '빌라나 투룸 지역명을 입력하세요',
+               원룸: '원룸 위치나 조건을 입력하세요',
+               오피스텔: '오피스텔 지역명 또는 조건',
+               상가: '상가/사무실 위치를 입력하세요',
+            }
+
+            tabs.forEach((tab, index) => {
+               tab.addEventListener('click', function (e) {
+                  e.preventDefault()
+
+                  // 탭 UI 토글
+                  tabs.forEach((t) => t.classList.remove('active'))
+                  tab.classList.add('active')
+
+                  // 검색창 플레이스홀더 변경 (탭 안에 있을 때만)
+                  const tabText = tab.textContent.trim()
+                  if (placeholders[tabText]) {
+                     searchInput.placeholder = placeholders[tabText]
+                  }
+
+                  // 뉴스 탭 토글
+                  mainColumns.forEach((col) => col.classList.remove('active'))
+                  if (mainColumns[index]) {
+                     mainColumns[index].classList.add('active')
+                  }
+               })
+            })
+         })
+
+         const tabType = tab.dataset.type
+         if (placeholders[tabType]) {
+            searchInput.placeholder = placeholders[tabType]
+         }
+      </script>
+   </head>
+   <body>
+      <div class="wrap">
+         <header>
+            <!-- navigation Start -->
+            <nav class="nav">
+               <a href="./index.html" class="nav__logo" style="width: 200px">
+                  <img src="./images/logo.png" alt="로고" width="200" />
+               </a>
+               <ul class="nav__menu" style="width: 820px">
+                  <li>
+                     <a href="#">
+                        <span class="w1">아파트</span>
+                        <span class="w2">매매/전월세/신축분양</span>
+                     </a>
+                     <ul class="sub-menu">
+                        <li><a href="#">매매/전월세</a></li>
+                        <li><a href="#">신축분양</a></li>
+                        <li><a href="#">인구흐름</a></li>
+                     </ul>
+                  </li>
+                  <li>
+                     <a href="#">
+                        <span class="w1">빌라, 투룸+</span>
+                        <span class="w2">신축분양/매매/전월세</span>
+                     </a>
+                     <ul class="sub-menu">
+                        <li><a href="#">빌라, 투룸 찾기</a></li>
+                        <li><a href="#">찜한 매물</a></li>
+                        <li><a href="#">빌라 내놓기(매매/전월세)</a></li>
+                     </ul>
+                  </li>
+                  <li>
+                     <a href="#">
+                        <span class="w1">원룸</span>
+                        <span class="w2">전월세</span>
+                     </a>
+                     <ul class="sub-menu">
+                        <li><a href="#">방찾기</a></li>
+                        <li><a href="#">찜한 매물</a></li>
+                        <li><a href="#">방 내놓기(전월세만)</a></li>
+                     </ul>
+                  </li>
+                  <li>
+                     <a href="#">
+                        <span class="w1">오피스텔</span>
+                        <span class="w2">도시형생활주택/전월세</span>
+                     </a>
+                     <ul class="sub-menu">
+                        <li><a href="#">오피스텔 찾기</a></li>
+                        <li><a href="#">찜한 매물</a></li>
+                        <li><a href="#">오피스텔 내놓기(전월세만)</a></li>
+                     </ul>
+                  </li>
+                  <li>
+                     <a href="#">
+                        <span class="w1">상가</span>
+                        <span class="w2">임대/매매</span>
+                     </a>
+                     <ul class="sub-menu">
+                        <li><a href="#">상가/점포</a></li>
+                        <li><a href="#">사무실</a></li>
+                        <li><a href="#">공유오피스</a></li>
+                        <li><a href="#">찜한 매물</a></li>
+                        <li><a href="#">상가/사무실 내놓기</a></li>
+                     </ul>
+                  </li>
+               </ul>
+               <div class="right-menu" style="width: calc(100% - 1020px); display: flex; justify-content: flex-end">
+                  <div style="display: flex; width: 280px">
+                     <button class="login">로그인 및 회원가입</button>
+                     <div class="right-menu__btn">
+                        중개사무소 가입 <br />
+                        및 광고문의
+                     </div>
+                     <div>&gt;</div>
+                  </div>
+               </div>
+            </nav>
+            <!-- navigation END -->
+         </header>
+
+         <main>
+            <!-- 어떤 집을 찾고 계세요?Search Started -->
+            <section class="main__banner1 main-section">
+               <div class="banner1__content">
+                  <h1>어떤 집을 찾고 계세요?</h1>
+                  <div class="category-tabs row">
+                     <ul class="row__menu">
+                        <li><a href="#" class="tab active" data-type="아파트">아파트</a></li>
+                        <li><a href="#" class="tab" data-type="빌라, 투룸+">빌라, 투룸+</a></li>
+                        <li><a href="#" class="tab" data-type="원룸">원룸</a></li>
+                        <li><a href="#" class="tab" data-type="오피스텔">오피스텔</a></li>
+                        <li><a href="#" class="tab" data-type="상가">상가</a></li>
+                     </ul>
+                  </div>
+                  <form action="/action_page.php" class="search-bar" style="margin-top: 20px">
+                     <label for="gsearch" class="visually-hidden">검색</label>
+
+                     <input type="search" id="gsearch" name="gsearch" />
+                     <button>🔍</button>
+                     <!-- <input type="submit" /> -->
+                     <!-- button: GPT // input type: HTML Reference //어느 걸 써야 하는지 나중에 알아볼 것 -->
+                  </form>
+               </div>
+            </section>
+            <!-- 어떤 집을 찾고 계세요?Search End -->
+
+            <!-- 소개할게요, 뉴스, 공지사항, 광고, 제휴 -->
+            <section class="main-content news-tabs">
+               <div class="main-column active ellipsis">
+                  <h3>소개할게요</h3>
+                  <hr />
+                  <ul>
+                     <li><img src="./images/banner1.jpg" alt="" width="300px" /></li>
+                  </ul>
+               </div>
+               <div class="main-column active ellipsis">
+                  <h3>뉴스</h3>
+                  <hr />
+                  <ul>
+                     <li>2025년 5월 전국 1만7,176세대 분양예정</li>
+                     <li>5월 입주물량의 절반 이상, 경기 지역에서 공급</li>
+                     <li>서울·세종, 3월 아파트 거래량 1월보다 두 배↑</li>
+                     <li>토지거래허가구역 해제후 잠·삼·대·청 아파트매매거래량 3.6배↑</li>
+                     <li>4월 전국 2만3,730세대 분양예정</li>
+                  </ul>
+               </div>
+               <div class="main-column active ellipsis">
+                  <h3>공지사항</h3>
+                  <hr />
+                  <ul>
+                     <li>[공지] 직방 개인정보처리방침 (2025/05/07) 개정안내</li>
+                     <li>[공지] 직방 부동산 정보 및 이벤트 수신 약관 (2025/02/24) 개정안내</li>
+                     <li>[공지] 직방 개인정보 처리방침 (2024/12/31) 개정안내</li>
+                     <li>[공지] 직방 개인정보 처리방침 (2024/11/01) 개정안내</li>
+                     <li>[공지]일부 단지 실거래 정보 미노출 및 업데이트 지연</li>
+                  </ul>
+               </div>
+               <div class="main-column active ellipsis">
+                  <h3>광고·제휴</h3>
+                  <hr />
+                  <ul>
+                     <li>광고상품 및 집판 홍보 문의</li>
+                     <li>직방채널 제휴 및 제안 문의</li>
+                  </ul>
+               </div>
+            </section>
+            <!-- 소개할게요, 뉴스, 공지사항, 광고, 제휴 end -->
+
+            <!-- 앱을 다운로드 하세요 -->
+            <section class="app-section">
+               <div class="app-container">
+                  <img src="./images/phone.png" alt="휴대폰" width="200px" />
+                  <div class="app-content">
+                     <h2>직방 앱을 다운받으세요!</h2>
+                     <div class="app-images">
+                        <a href="https://play.google.com/store/apps/details?id=com.chbreeze.jikbang4a" target="_blank">
+                           <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" />
+                        </a>
+                        <a href="https://apps.apple.com/kr/app/%EC%A7%81%EB%B0%A9-%EC%95%84%ED%8C%8C%ED%8A%B8-%EC%9B%90%EB%A3%B8-%EC%98%A4%ED%94%BC%EC%8A%A4%ED%85%94-%EB%B9%8C%EB%9D%BC/id503098735" target="_blank">
+                           <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" alt="App Store" />
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </section>
+         </main>
+         <footer>
+            <div class="footer-menu">
+               <a href="#">회사소개</a> | <a href="#">채용정보</a> | <a href="#">이용약관</a> | <a href="#">개인정보 처리방침</a> | <a href="#">위치기반 서비스 이용약관</a> |
+               <a href="#">중개사사이트 바로가기</a>
+            </div>
+            <p class="footer-info">
+               상호 : (주)직방 | 대표 : 안성우 | 사업자등록번호 : 120-87-61559 <br />주소 : 서울특별시 강남구 영동대로 731, 지하 2층 (청담동, 신영빌딩) (우 : 06072) <br />통신판매업 신고번호 : 제2021-서울강남-06358호 <br />이메일 : cs@zigbang.com | 서비스제휴문의 :partnership@zigbang.com | 분양광고
+               문의 : ad@zigbang.com | 팩스 : 02-568-4908
+            </p>
+
+            <p class="footer-info">Copyright © ZIGBANG. All Rights Reserved.</p>
+         </footer>
+      </div>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+   </body>
+</html>
